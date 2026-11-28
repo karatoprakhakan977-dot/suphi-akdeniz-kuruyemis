@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eee6d6">
+  <meta name="description" content="Suphi Akdeniz Kuruyemiş ürün fiyatları yönetim paneli.">
+  <title>Fiyat Yönetimi | Suphi Akdeniz Kuruyemiş</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="supabase-config.js" defer></script>
+  <script src="supabase-client.js" defer></script>
+  <script src="product-catalog.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin-page">
+  <header class="site-header admin-header">
+    <a class="brand" href="index.html" aria-label="Suphi Akdeniz Kuruyemiş ana sayfa">
+      <img class="brand-mark" src="assets/logo.jpg" alt="" aria-hidden="true">
+      <span class="brand-name">SUPHİ AKDENİZ <small>KURUYEMİŞ</small></span>
+    </a>
+    <a class="back-top" href="index.html#urunler">Ürünlere dön <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="admin-shell">
+    <p class="eyebrow"><span></span> Suphi Akdeniz Kuruyemiş</p>
+    <h1>Fiyat listesi <em>yönetimi</em></h1>
+    <p class="admin-intro">Burada kaydettiğiniz fiyatlar, ürünler bölümünü ziyaret eden herkese yansır.</p>
+
+    <p class="admin-status" id="admin-status" role="status" aria-live="polite"></p>
+
+    <section class="admin-panel" id="login-panel" aria-labelledby="login-title">
+      <h2 id="login-title">Yönetici girişi</h2>
+      <form id="login-form" class="login-form">
+        <label class="admin-field">
+          <span>E-posta</span>
+          <input name="email" type="email" autocomplete="username" required>
+        </label>
+        <label class="admin-field">
+          <span>Şifre</span>
+          <input name="password" type="password" autocomplete="current-password" required>
+        </label>
+        <button class="button button-dark admin-submit" type="submit">Giriş yap</button>
+      </form>
+      <button class="text-button forgot-password-link" id="show-reset-request" type="button">Şifremi unuttum</button>
+    </section>
+
+    <section class="admin-panel" id="reset-request-panel" aria-labelledby="reset-request-title" hidden>
+      <h2 id="reset-request-title">Şifrenizi sıfırlayın</h2>
+      <p class="admin-panel-description">Hesabınıza bağlı e-posta adresini girin. Parola yenileme bağlantısını e-posta ile gönderelim.</p>
+      <form id="reset-request-form" class="login-form reset-request-form">
+        <label class="admin-field">
+          <span>E-posta</span>
+          <input name="email" type="email" autocomplete="email" required>
+        </label>
+        <button class="button button-dark admin-submit" type="submit">Sıfırlama bağlantısı gönder</button>
+      </form>
+      <button class="text-button return-to-login" type="button">Giriş ekranına dön</button>
+    </section>
+
+    <section class="admin-panel" id="new-password-panel" aria-labelledby="new-password-title" hidden>
+      <h2 id="new-password-title">Yeni şifre belirleyin</h2>
+      <p class="admin-panel-description">E-posta ile gelen güvenli bağlantı doğrulandı. Yeni şifrenizi belirleyin.</p>
+      <form id="new-password-form" class="login-form new-password-form">
+        <label class="admin-field">
+          <span>Yeni şifre</span>
+          <input name="password" type="password" autocomplete="new-password" minlength="8" required>
+        </label>
+        <label class="admin-field">
+          <span>Yeni şifre (tekrar)</span>
+          <input name="password-confirmation" type="password" autocomplete="new-password" minlength="8" required>
+        </label>
+        <button class="button button-dark admin-submit" type="submit">Şifreyi güncelle</button>
+      </form>
+    </section>
+
+    <section class="admin-panel" id="prices-panel" aria-labelledby="prices-title" hidden>
+      <div class="admin-panel-heading">
+        <div>
+          <h2 id="prices-title">Ürün fiyatları</h2>
+          <p>Fiyatı boş bırakırsanız ziyaretçilere fiyat yerine iletişim notu gösterilir.</p>
+        </div>
+        <button class="admin-logout" id="logout-button" type="button">Çıkış yap</button>
+      </div>
+      <div class="price-editor-list" id="price-editor-list"></div>
+    </section>
+  </main>
+  <footer class="site-footer admin-footer">
+    <a class="brand footer-brand" href="index.html">
+      <img class="brand-mark" src="assets/logo.jpg" alt="" aria-hidden="true">
+      <span class="brand-name">SUPHİ AKDENİZ <small>KURUYEMİŞ</small></span>
+    </a>
+    <small class="copyright">© <span id="year"></span> Suphi Akdeniz Kuruyemiş</small>
+  </footer>
+</body>
+</html>
