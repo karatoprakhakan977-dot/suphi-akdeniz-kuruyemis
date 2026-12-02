@@ -10,5 +10,15 @@ window.PRODUCT_CATALOG = [
   { id: 'kuru-kahve', name: 'Kuru kahve' },
   { id: 'kaju', name: 'Kaju' },
   { id: 'hurma', name: 'Hurma' },
-  { id: 'kuru-meyve-cesitleri', name: 'Kuru meyve çeşitleri' }
+  { id: 'kuru-meyve-cesitleri', name: 'Kuru meyve çeşitleri' },
+  { id: 'ceviz', name: 'Ceviz' },
+  { id: 'leblebi', name: 'Leblebi' },
+  { id: 'kuru-kayisi', name: 'Kuru kayısı' },
+  { id: 'kuru-incir', name: 'Kuru incir' },
+  { id: 'kuru-uzum', name: 'Kuru üzüm' },
+  { id: 'kuru-erik', name: 'Kuru erik' },
+  { id: 'karisik-kuruyemis', name: 'Karışık kuruyemiş' },
+  { id: 'lokum-cesitleri', name: 'Lokum çeşitleri' },
+  { id: 'bakliyat-cesitleri', name: 'Bakliyat çeşitleri' },
+  { id: 'baharat-cesitleri', name: 'Baharat çeşitleri' }
 ];

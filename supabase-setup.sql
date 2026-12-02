@@ -64,7 +64,17 @@ values
   ('kuru-kahve', null, 'kg'),
   ('kaju', null, 'kg'),
   ('hurma', null, 'kg'),
-  ('kuru-meyve-cesitleri', null, 'kg')
+  ('kuru-meyve-cesitleri', null, 'kg'),
+  ('ceviz', null, 'kg'),
+  ('leblebi', null, 'kg'),
+  ('kuru-kayisi', null, 'kg'),
+  ('kuru-incir', null, 'kg'),
+  ('kuru-uzum', null, 'kg'),
+  ('kuru-erik', null, 'kg'),
+  ('karisik-kuruyemis', null, 'kg'),
+  ('lokum-cesitleri', null, 'kg'),
+  ('bakliyat-cesitleri', null, 'kg'),
+  ('baharat-cesitleri', null, 'kg')
 on conflict (product_id) do nothing;
 
 -- Yönetici hesabı oluşturulduktan sonra aşağıdaki sorgudaki e-posta adresini
